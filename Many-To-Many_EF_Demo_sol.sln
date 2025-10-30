@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Many-To-Many_EF_Demo", "Many-To-Many_EF_Demo\Many-To-Many_EF_Demo.csproj", "{5B0F1C1B-7EA1-4128-93A6-B330C6DECAAD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B0F1C1B-7EA1-4128-93A6-B330C6DECAAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B0F1C1B-7EA1-4128-93A6-B330C6DECAAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B0F1C1B-7EA1-4128-93A6-B330C6DECAAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B0F1C1B-7EA1-4128-93A6-B330C6DECAAD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EF228555-6EE7-4F88-BA38-3CE873694480}
+	EndGlobalSection
+EndGlobal
